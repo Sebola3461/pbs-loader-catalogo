@@ -1,0 +1,19 @@
+{
+  "id": "mapa",
+  "nome": "Mapa",
+  "tipo": "plugin",
+  "autor": "anydjdiy",
+  "dono": {
+    "site": "01a27b94-ce8e-7316-9479-61e24fe46467"
+  },
+  "descricao": "Mapa rio de janeiro + zona norte Guirf32 Thiago baker",
+  "versoesDoJogo": [
+    "307"
+  ],
+  "origem": {
+    "externa": {
+      "url": "https://www.lukasgameplays.com.br/2025/10/18/mapa-zona-norte-rio-de-janeiro-v2-3-fase-3/"
+    }
+  },
+  "pagina": "https://www.lukasgameplays.com.br/2025/10/18/mapa-zona-norte-rio-de-janeiro-v2-3-fase-3/"
+}
