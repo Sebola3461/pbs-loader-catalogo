@@ -1,0 +1,20 @@
+{
+  "id": "betteranimations",
+  "nome": "BetterAnimations",
+  "tipo": "plugin",
+  "autor": "Gui0o3",
+  "dono": {
+    "site": "01a299f6-ac12-7312-9e9b-00e774e3e939"
+  },
+  "descricao": "O mod Acrescenta Várias animações suaves no veículo, Maneco do Freio de mão, botões em geral, Limpadores, Marcha, catraca girando, etc\nTambém adiciona estados de conservação do veículo, vibrações em retrovisores, volante, folga na direção, vibrações em balaústres, cadeiras e catraca",
+  "versoesDoJogo": [
+    "307"
+  ],
+  "origem": {
+    "github": {
+      "repo": "GuiFrr03/BetterAnimations",
+      "tag": "v",
+      "arquivo": "BetterAnimations.dll"
+    }
+  }
+}
