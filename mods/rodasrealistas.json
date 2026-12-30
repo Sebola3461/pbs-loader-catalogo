@@ -1,0 +1,18 @@
+{
+  "id": "rodasrealistas",
+  "nome": "RodasRealistas",
+  "tipo": "plugin",
+  "autor": "CalebeMCCM3D",
+  "dono": {
+    "site": "01a2c4d6-fdee-7049-b303-e13914384643"
+  },
+  "descricao": "RodasRealistas (v1.5.0), para Proton Bus Simulator (PC, com PBSLoader)\n\nDeixa o comportamento das rodas mais próximo do de um ônibus de verdade: a carroceria balança nas curvas, mas as rodas não inclinam junto com ela. Cada par se alinha pelo solo, como num eixo rígido, continuando a girar e esterçar normalmente.\n\nRecursos\n- Rodas alinhadas pelo asfalto ou pela horizontal, à sua escolha.\n- Opção de levantar a roda de dentro em curvas fortes (desligada por padrão).\n- Mexe apenas no visual das rodas, sem alterar a física de direção.\n- Compatível com os objetos `_wheel_fl_`, `_wheel_fr_`, `_wheel_rl_`, `_wheel_rr_`, `_wheel_rl2_`, `_wheel_rr2_`, `_wheel_rl3_` e `_wheel_rr3_`.\n\nComandos\n- Shift + 7: alinhar pelo solo ou pela horizontal\n- Shift + 8 / Shift + 5: roda de dentro sobe mais / menos\n- Shift + 0: ligar ou desligar\n\nInstalação: com o PBSLoader instalado, copie `RodasRealistas.dll` para a pasta `Mods` do jogo.",
+  "versoesDoJogo": [
+    "307"
+  ],
+  "origem": {
+    "externa": {
+      "url": "https://www.mediafire.com/file/32lu2974doi8dpg/RodasRealistas.dll/file"
+    }
+  }
+}
